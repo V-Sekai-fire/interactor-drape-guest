@@ -16,7 +16,7 @@ lake exe emit_shaders
 
 ## Status
 
-The `lean` workflow builds the Lean kernels. No workflow here builds the guest ELF; `transport-meshing-pen` does.
+The `lean` workflow builds the Lean kernels. No workflow builds the guest ELF, and this repository has no build file for it.
 
 ## Licence
 
